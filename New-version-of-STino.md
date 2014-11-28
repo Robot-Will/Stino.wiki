@@ -6,7 +6,7 @@
 It can be found in the ``GIT tree`` as a new ``branch``, and will be transitioned to ``master`` once stable.
 see the [branch](https://github.com/Robot-Will/Stino/tree/new-stino) or download as a [zip file](https://github.com/Robot-Will/Stino/archive/new-stino.zip) which gets updated at every ``commit``.
 
-### Installation procedure by [@gonzoid](https://github.com/gonzoid), originally from [issue #179](https://github.com/Robot-Will/Stino/issues/179)
+#### Installation procedure by [@gonzoid](https://github.com/gonzoid), originally from [issue #179](https://github.com/Robot-Will/Stino/issues/179)
 
 Hello,
 
