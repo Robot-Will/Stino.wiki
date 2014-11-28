@@ -7,8 +7,8 @@ I suggest using this prefix:
 
 **examples:
 
-* __[STino][ST2] issue uploading with programmer** => first version of STino on Sublime Text 2
+* __[STino][ST2] issue uploading with programmer__ => first version of STino on Sublime Text 2
 
-* **[new-STino][ST3] missing snippets for...** => second version of STino (branch new-stino) on Sublime Text 3
+* __[new-STino][ST3] missing snippets for...__ => second version of STino (branch new-stino) on Sublime Text 3
 
 hope this catches :)
