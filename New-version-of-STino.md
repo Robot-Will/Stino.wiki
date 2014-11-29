@@ -17,7 +17,7 @@ Here is a quick how-to for people not familiar with manual installation:
 Install the new-stino branch:
 
 
-2. Download the new-stino branch of Stino as a zip file, and extract it.
+2. Download the new-stino branch of Stino as a [zip file](https://github.com/Robot-Will/Stino/archive/new-stino.zip), and extract it.
     * Extract Stino-new-stino folder
     * Click the menu Preferences->Browse Packages...
     * Copy the Stino-new-stino folder into the Packages folder
