@@ -1,7 +1,7 @@
 # How to manually install Stino?
 
 ## 1. Disable your current installation of Stino to avoid menu mix-up
-  * Click the menu `Preferences > Package Control > Disable Package > Arduino-like IDE`
+  * Click the menu `Preferences->Package Control->Disable Package->Arduino-like IDE`
 
 ## 2. Install the new-stino branch
   * Download the [new-stino branch of Stino](https://github.com/Robot-Will/Stino/archive/new-stino.zip) as a zip file, and extract it
