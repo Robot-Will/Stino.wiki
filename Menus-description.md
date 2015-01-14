@@ -1,4 +1,6 @@
-# Arduino menu
+# How to use Stino menus?
+
+## Arduino menu
 + **Update Menu**
 refreshes the content of the Arduino menu
 + **New Sketch**
@@ -87,7 +89,7 @@ contains a list of available translations for the Arduino menu
   + **About Stino**
   opens the [GitHub page of Stino](https://github.com/Robot-Will/Stino) in the web browser
 
-# Package Settings menu
+## Package Settings menu
 *Located in `Preferences -> Package Settings -> Stino (Arduino Like IDE)`*
 + **Show Arduino Menu**
 allows you to show or hide the Arduino menu
