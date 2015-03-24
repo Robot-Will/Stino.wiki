@@ -1,1 +1,1 @@
-Welcome to the Stino wiki!
+Welcome to official the Stino wiki!
