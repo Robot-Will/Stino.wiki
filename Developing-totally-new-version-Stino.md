@@ -1,6 +1,6 @@
 # Developing totally new version Stino
 
-** [Notice] Not finished, will be updated sometimes. **
+**[Notice] Not finished, will be updated sometimes.**
 
 I will give the detail information of the totally new plugin.
 
