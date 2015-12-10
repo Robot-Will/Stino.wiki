@@ -1,6 +1,6 @@
 # Developing totally new version Stino
 
-**[Notice] Not finished, will be updated sometimes.**
+**[Notice] Not finished, will be updated sometimes. Code will be in [ST4Arduino16] branch.**
 
 I will give the detail information of the totally new plugin.
 
