@@ -4,7 +4,13 @@
 
 ## Part I: PyArduino
 
-### Step 1. Download packages_list.json
+### 1. Directory
+
+### 2. Class
+
+### 3. Flow Chart
+
+#### Step 1. Download packages_list.json
 
 ![Step1](https://github.com/Robot-Will/Stino/blob/gh-pages/wiki/wiki_dev_01.jpg)
 
