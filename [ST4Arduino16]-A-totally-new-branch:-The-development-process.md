@@ -48,9 +48,11 @@ DOCUMENTS_DIR/Arduino
 
 ### 3. Flow Chart
 
-#### Step 1. Download packages_list.json
+#### 3.1 Start
 
-![Step1](https://github.com/Robot-Will/Stino/blob/gh-pages/wiki/wiki_dev_01.jpg)
+settings
+
+board_manager
 
 ## Part II: Stino
 
