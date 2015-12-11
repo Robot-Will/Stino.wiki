@@ -8,13 +8,41 @@
 
 #### 1.1 System Directory
 
-#### 1.2 Setting Directory
+##### [DOCUMENTS_DIR]
 
-·1234·
+Windows: get [Documents] path from registry.
 
-#### 1.3 Arduino Packages Directory
+Linux: ~
+
+OSX: ~/Documents
+
+##### [USER_APP_DIR]
+
+Windows: LOCALAPPDATA
+
+Linux: ~/.config
+
+OSX: ~/Library
+
+##### [SUBLIME_PACKAGES_DIR]
+
+sublime.packages_path()
+
+#### 1.2 Setting Directory: [setting_dir]
+
+in sublime_text: SUBLIME_PACKAGES_DIR/Pyarduino
+
+others: USER_APP_DIR/Pyarduino
+
+#### 1.3 Arduino Packages Directory: [arduino_packages_dir]
+
+linux: ~/.arduino15
+
+others: USER_APP_DIR/Arduino15
 
 #### 1.4 Arduino Sketchbook Directory
+
+DOCUMENTS_DIR/Arduino
 
 ### 2. Class
 
