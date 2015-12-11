@@ -8,7 +8,7 @@
 
 #### 1.1 System Directory
 
-##### *[DOCUMENTS_DIR]
+##### 1.1.1 [DOCUMENTS_DIR]
 
 Windows: get [Documents] path from registry.
 
@@ -16,7 +16,7 @@ Linux: ~
 
 OSX: ~/Documents
 
-##### *[USER_APP_DIR]
+##### 1.1.2 [USER_APP_DIR]
 
 Windows: LOCALAPPDATA
 
@@ -24,7 +24,7 @@ Linux: ~/.config
 
 OSX: ~/Library
 
-##### *[SUBLIME_PACKAGES_DIR]
+##### 1.1.3 [SUBLIME_PACKAGES_DIR]
 
 sublime.packages_path()
 
