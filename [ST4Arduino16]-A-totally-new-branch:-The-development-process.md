@@ -15,3 +15,5 @@
 ![Step1](https://github.com/Robot-Will/Stino/blob/gh-pages/wiki/wiki_dev_01.jpg)
 
 ## Part II: Stino
+
+### 1. Flow Chart
