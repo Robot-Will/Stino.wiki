@@ -1,5 +1,3 @@
-# How to Upload on Save?
-
 You can create a Sublime Plugin to upload your code on save!
 
 ## Creating Plugin
