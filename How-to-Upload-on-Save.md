@@ -6,6 +6,7 @@ You can create a Sublime Plugin to upload your code on save!
 
 - In the new plugin, paste the code below:
 
+    ```python
     import sublime, sublime_plugin, re
 
     class SaveAndDoStuff(sublime_plugin.EventListener):
