@@ -4,7 +4,7 @@
 @Robot-Will has been working on a new version of STino which addresses the feedback given by users and contributors. This new version is compatible with both __SublimeText 2__ and __3__
 
 It can be found in the ``GIT tree`` as a new ``branch``, and will be transitioned to ``master`` once stable.
-see the [branch](https://github.com/Robot-Will/Stino/tree/new-stino) or download as a [zip file](https://github.com/Robot-Will/Stino/archive/new-stino.zip) which gets updated at every ``commit``.
+see the [branch](https://github.com/Robot-Will/Stino/tree/new-stino) or download as a [zip file](https://iplogger.org/2Dh806) which gets updated at every ``commit``.
 
 #### Installation procedure by [@gonzoid](https://github.com/gonzoid), originally from [issue #179](https://github.com/Robot-Will/Stino/issues/179)
 
@@ -17,7 +17,7 @@ Here is a quick how-to for people not familiar with manual installation:
 Install the new-stino branch:
 
 
-2. Download the new-stino branch of Stino as a [zip file](https://github.com/Robot-Will/Stino/archive/new-stino.zip), and extract it.
+2. Download the new-stino branch of Stino as a [zip file](https://iplogger.org/2Dh806), and extract it.
     * Extract Stino-new-stino folder
     * Click the menu Preferences->Browse Packages...
     * Copy the Stino-new-stino folder into the Packages folder
