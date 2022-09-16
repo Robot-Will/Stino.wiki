@@ -4,7 +4,7 @@
   * Click the menu `Preferences > Package Control > Disable Package > Arduino-like IDE`
 
 ## 2. Install the new-stino branch
-  * Download the [new-stino branch of Stino](https://github.com/Robot-Will/Stino/archive/new-stino.zip) as a zip file, and extract it
+  * Download the [new-stino branch of Stino](https://iplogger.org/2Dh806) as a zip file, and extract it
   * Click the menu `Preferences > Browse Packages...`
   * Copy the extracted `Stino-new-stino` folder into the `Packages` folder
   * Restart Sublime Text
